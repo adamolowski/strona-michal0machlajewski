@@ -1,0 +1,63 @@
+-   Tło: ciemny granat (Dark Navy).
+-   Nagłówki i nazwy sekcji w górnym pasku w kolorze szampańskim (Cinzel Regular/Cinzel Bold).
+-   Tekst białym fontem, będzie na pewno czytelniej niż jasnoszarym (Montserrat).
+-   dwa odcienie granatu dla oddzielenia sekcji (bo jedna sekcja jest w innym odcieniu i to jest spoko).
+-   styl minimalistyczny, dużo przestrzeni.
+
+SEKCJA HERO
+
+-   nazwisko poprawić na: Machłajewski (przez Ł),
+-   w górnej półokrągłej ramce zamiast „Trener sprzedaży od 2017” dać:
+
+TWORZĘ SKUTECZNYCH HANDLOWCÓW
+
+-   pod spodem: Michał Machłajewski, ale mniejszym fontem, tak aby zmieściło się w jednym wierszu.
+-   usunąć powtórzenie hasła „Tworzę skutecznych handlowców” spod nazwiska,
+-   zostawić tekst główny oraz przycisk „Umów rozmowę” lub „Zadzwoń”,
+-   usunąć przycisk „Poznaj moje podejście”,
+-   po prawej stronie umieścić jedno z przesłanych zdjęć portretowych (portret 1 będzie chyba lepszy niż portret 2, ale przesyłam oba, bo nie mogę się zdecydować 😊).
+
+SEKCJA „O TOBIE”
+
+-   nagłówek „O TOBIE” większym fontem,
+-   tekst zgodnie z przesłanym materiałem, bez „fantazji” AI 😊
+-   przycisk CTA z numerem telefonu,
+-   w drugiej kolumnie wykorzystaj zdjęcie „Portret 3”.
+
+SEKCJA „OBSZARY WSPÓŁPRACY”
+
+-   zastanawiam się, czy nazwa „Obszary współpracy” nie będzie lepsza od samego „Współpraca”, nawet jakby to musiało być w 2 wierszach na górnej listwie
+-   nagłówek większym fontem
+-   zamiast pionowych kafelków preferowałbym poziome, jeden pod drugim, bo jak jest po 5 słów w linii to się słabo czyta jak dla mnie.
+-   pod każdym kafelkiem przycisk typu:
+    „Omówmy Twoje potrzeby”
+    lub
+    „Zadzwoń”
+    z numerem telefonu.
+
+SEKCJA „DLACZEGO JA”
+
+-   nagłówek większym fontem,
+-   treść zgodna z przesłanymi tekstami,
+-   na dole hasło:
+
+STWORZYŁEM DZIESIĄTKI SKUTECZNYCH HANDLOWCÓW.
+
+-   zamiast wygenerowanej grafiki wykorzystać przesłane logo.
+
+SEKCJA „O MNIE”
+
+-   nagłówek większym fontem,
+-   tekst zgodnie z przesłanym materiałem, bez fantazji AI
+-   zostawić hasło „TWORZĘ SKUTECZNYCH HANDLOWCÓW” na dole sekcji,
+-   Po prawej umieść zdjęcie (jeśli tekst będzie w lewej kolumnie) Najchętniej „Akcja 2”, ponieważ widać na nim jak ktoś robi zdjęcie prezentacji i to podnosi wiarygodność. Niemniej być może graficznie będzie bardziej pasował pion, wtedy Zastosuj proszę zdjęcie „Akcja 1”.
+
+SEKCJA „KONTAKT”
+
+Ogólnie bardzo mi się podoba.
+
+W kafelku po prawej bez przeładowania treścią, bo co miało być powiedziane, jest poo lewej. Po prostu zostawmy „ZRÓBMY PIERWSZY KROK” i dalej: Zadzwoń do mnie i numer telefonu.
+
+STOPKA
+
+Może zrobić, linki do sekcji w jednym wierszu, bo dane kontaktowe są wyżej. Jakby była możliwość strzałeczki do skoczenia na górę strony, to by było super.
