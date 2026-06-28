@@ -6,6 +6,9 @@ import { useState, useEffect } from "react";
 import { Phone, Mail, Linkedin, MapPin, Menu, X, ArrowRight, ArrowUp } from "lucide-react";
 import { motion } from "framer-motion";
 import NotFound from "@/pages/not-found";
+import portret1 from "@assets/Portret_1_1782656383088.jpg";
+import portret3 from "@assets/Portret_3_1782656383088.jpg";
+import akcja1 from "@assets/akcja_1_1782656383088.jpg";
 
 const queryClient = new QueryClient();
 
@@ -187,7 +190,7 @@ function Home() {
               className="hidden lg:flex relative justify-center items-center"
             >
               <div className="relative w-full max-w-[420px] aspect-[3/4] rounded-lg overflow-hidden border border-primary/20">
-                <PhotoPlaceholder label="Portret 1 — zdjęcie do wstawienia" className="absolute inset-0" />
+                <img src={portret1} alt="Michał Machłajewski" className="absolute inset-0 w-full h-full object-cover object-top" />
                 <div className="absolute bottom-4 left-4 bg-background/90 backdrop-blur-sm border border-primary/20 rounded-lg p-3 shadow-2xl">
                   <div className="font-serif font-bold text-xl text-primary">25 mln zł+</div>
                   <div className="font-sans text-[10px] text-muted-foreground uppercase tracking-widest">roczne obroty portfolio</div>
@@ -269,7 +272,7 @@ function Home() {
               transition={{ duration: 0.9 }}
               className="hidden lg:block"
             >
-              <PhotoPlaceholder label="Portret 3 — zdjęcie do wstawienia" className="w-full aspect-[3/4] rounded-lg" />
+              <img src={portret3} alt="Michał Machłajewski" className="w-full aspect-[3/4] rounded-lg object-cover object-center" />
             </motion.div>
 
           </div>
@@ -447,7 +450,7 @@ function Home() {
               transition={{ duration: 0.9 }}
               className="hidden lg:flex flex-col gap-4"
             >
-              <PhotoPlaceholder label="Akcja 2 (lub Akcja 1 jeśli pionowe) — zdjęcie do wstawienia" className="w-full aspect-[4/5] rounded-lg" />
+              <img src={akcja1} alt="Michał Machłajewski podczas szkolenia" className="w-full aspect-[4/5] rounded-lg object-cover object-top" />
             </motion.div>
 
           </div>
