@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "EF41E5jl8pkfqaGZvgDdz"
+uri = "file://michal-machlajewski-landing.tar.gz"
+type = "unspecified"
+title = "Kod strony – Michał Machłajewski"
