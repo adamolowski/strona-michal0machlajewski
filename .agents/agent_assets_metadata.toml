@@ -6,3 +6,9 @@ id = "EF41E5jl8pkfqaGZvgDdz"
 uri = "file://michal-machlajewski-landing.tar.gz"
 type = "unspecified"
 title = "Kod strony – Michał Machłajewski"
+
+[[outputs]]
+id = "feApxc5dtd2r3Itb9v4jQ"
+uri = "file://strona-michal.tar.gz"
+type = "unspecified"
+title = "Strona Michał Machłajewski (45 MB)"
