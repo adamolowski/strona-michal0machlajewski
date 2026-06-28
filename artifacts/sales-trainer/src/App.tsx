@@ -71,11 +71,11 @@ function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+48601157315"
+            href="tel:+48607490040"
             className="ml-4 bg-primary text-background px-6 py-2 rounded-sm text-sm font-sans font-medium hover:bg-primary/90 transition-colors"
             data-testid="nav-phone-cta"
           >
-            +48 601 157 315
+            +48 607 490 040
           </a>
         </nav>
 
@@ -102,12 +102,12 @@ function Navbar() {
             </a>
           ))}
           <a
-            href="tel:+48601157315"
+            href="tel:+48607490040"
             className="mt-8 bg-primary text-background px-6 py-3 rounded-sm text-sm font-sans font-medium text-center hover:bg-primary/90 transition-colors"
             onClick={() => setMobileMenuOpen(false)}
             data-testid="mobile-nav-phone-cta"
           >
-            +48 601 157 315
+            +48 607 490 040
           </a>
         </div>
       )}
@@ -174,11 +174,11 @@ function Home() {
 
               <motion.div variants={fadeInUp}>
                 <a
-                  href="tel:+48601157315"
+                  href="tel:+48607490040"
                   className="inline-flex justify-center items-center gap-2 border border-primary text-primary hover:bg-primary hover:text-background transition-colors px-8 py-3 rounded-sm font-sans text-sm uppercase tracking-wider"
                   data-testid="hero-phone-cta"
                 >
-                  <Phone size={16} /> Umów rozmowę +48 601 157 315
+                  <Phone size={16} /> Umów rozmowę +48 607 490 040
                 </a>
               </motion.div>
             </motion.div>
@@ -256,11 +256,11 @@ function Home() {
 
               <motion.div variants={fadeInUp}>
                 <a
-                  href="tel:+48601157315"
+                  href="tel:+48607490040"
                   className="inline-flex items-center gap-2 bg-primary text-background px-8 py-3 rounded-sm font-sans text-sm uppercase tracking-wider hover:bg-primary/90 transition-colors"
                   data-testid="otobie-cta"
                 >
-                  <Phone size={16} /> Porozmawiajmy +48 601 157 315
+                  <Phone size={16} /> Porozmawiajmy +48 607 490 040
                 </a>
               </motion.div>
             </motion.div>
@@ -334,7 +334,7 @@ function Home() {
                 </div>
                 <div className="md:pt-1">
                   <a
-                    href="tel:+48601157315"
+                    href="tel:+48607490040"
                     className="inline-flex items-center gap-2 bg-primary text-background px-6 py-3 rounded-sm font-sans text-xs uppercase tracking-wider hover:bg-primary/90 transition-colors whitespace-nowrap"
                     data-testid={`service-cta-${i}`}
                   >
@@ -489,7 +489,7 @@ function Home() {
               className="space-y-8"
             >
               {[
-                { icon: Phone, label: "Telefon", value: "+48 601 157 315", href: "tel:+48601157315", testid: "contact-phone" },
+                { icon: Phone, label: "Telefon", value: "+48 607 490 040", href: "tel:+48607490040", testid: "contact-phone" },
                 { icon: Mail, label: "Email", value: "michal@machlajewski.pl", href: "mailto:michal@machlajewski.pl", testid: "contact-email" },
                 { icon: Linkedin, label: "LinkedIn", value: "michal-machlajewski", href: "https://linkedin.com/in/michal-machlajewski", external: true, testid: "contact-linkedin" },
               ].map((item, i) => (
@@ -536,11 +536,11 @@ function Home() {
                 </h3>
                 <p className="text-white/65 font-sans font-light text-base">Zadzwoń do mnie.</p>
                 <a
-                  href="tel:+48601157315"
+                  href="tel:+48607490040"
                   className="inline-flex items-center gap-3 bg-primary text-background px-8 py-4 rounded-sm font-sans font-semibold uppercase tracking-widest text-sm hover:bg-primary/90 transition-colors"
                   data-testid="contact-cta-button"
                 >
-                  <Phone size={18} /> +48 601 157 315
+                  <Phone size={18} /> +48 607 490 040
                 </a>
               </div>
             </motion.div>
