@@ -12,3 +12,9 @@ id = "feApxc5dtd2r3Itb9v4jQ"
 uri = "file://strona-michal.tar.gz"
 type = "unspecified"
 title = "Strona Michał Machłajewski (45 MB)"
+
+[[outputs]]
+id = "qTSvrut2nGSEVVVlKUIhu"
+uri = "file://kod-strony-michal.tar.gz"
+type = "unspecified"
+title = "Kod strony – 109 KB (bez zdjęć)"
