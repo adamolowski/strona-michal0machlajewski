@@ -9,7 +9,7 @@ import NotFound from "@/pages/not-found";
 import portret1 from "@assets/Portret_1_1782656383088.jpg";
 import portret3 from "@assets/Portret_3_1782656383088.jpg";
 import akcja1 from "@assets/akcja_1_1782656383088.jpg";
-import logo from "@assets/logo_mm.png";
+import logo from "@assets/logo_mm_transparent.png";
 
 const queryClient = new QueryClient();
 
@@ -360,7 +360,7 @@ function Home() {
               transition={{ duration: 0.9 }}
               className="flex items-center justify-center"
             >
-              <img src={logo} alt="Michał Machłajewski – Effekt Szefa Sprzedaży" className="w-full max-w-sm" />
+              <img src={logo} alt="Michał Machłajewski – Effekt Szefa Sprzedaży" className="w-full max-w-sm" style={{ filter: "drop-shadow(0 0 12px rgba(201,169,110,0.25)) brightness(1.15) contrast(1.1)" }} />
             </motion.div>
 
             {/* Right */}
